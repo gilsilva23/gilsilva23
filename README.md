@@ -15,8 +15,7 @@ Former Microsoft Cloud Security Engineer (Azure Government Cloud) and Cybersecur
 
 - **[aks-secure-baseline](https://github.com/gilsilva23/aks-secure-baseline)** — A secure-by-default AKS reference implementation (private cluster, Entra Workload ID, Azure Policy, Defender for Containers)
 - **[kubernetes-security-lab](https://github.com/gilsilva23/kubernetes-security-lab)** — Hands-on Kubernetes hardening lab (RBAC, network policies, policy enforcement)
-- **[secure-cicd-aks](https://github.com/gilsilva23/secure-cicd-aks)** — Secure supply-chain delivery to AKS: Trivy scan gates, SBOM, Cosign keyless signing, provenance attestations, OIDC deploy with no stored secrets
-- **cloud-security-detections** *(in progress)* — KQL detections for Entra ID and AKS, with tuning notes
+- **[cloud-security-detections](https://github.com/gilsilva23/cloud-security-detections)** — Microsoft Sentinel/Defender KQL detections for Entra ID, AKS, Key Vault, and Azure activity, mapped to MITRE ATT&CK with sample data and response playbooks
 
 ## Background
 
