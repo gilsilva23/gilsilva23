@@ -1,0 +1,31 @@
+# Hi, I'm Gil Silva
+
+**Cloud Security Engineer | Kubernetes & Azure Security**
+
+Former Microsoft Cloud Security Engineer (Azure Government Cloud) and Cybersecurity Consultant. I help organizations assess risk, strengthen cloud defenses, and meet compliance requirements — identity first, least privilege by default, and controls you can actually operate.
+
+## What I work on
+
+- **Azure & cloud security** — Azure Government Cloud, identity and access management, secure cloud infrastructure, vulnerability assessment
+- **Kubernetes & cloud-native** — Kubernetes, cloud-native architecture, migration from monolithic to cloud-native applications
+- **Compliance** — FedRAMP, NIST, and STIG-aligned security for mission-critical systems
+- **Engineering leadership** — leading cross-functional and international engineering teams, SDLC, technical customer support for enterprise customers
+
+## Featured projects
+
+- **[aks-secure-baseline](https://github.com/gilsilva23/aks-secure-baseline)** — A secure-by-default AKS reference implementation (private cluster, Entra Workload ID, Azure Policy, Defender for Containers)
+- **[kubernetes-security-lab](https://github.com/gilsilva23/kubernetes-security-lab)** — Hands-on Kubernetes hardening lab (RBAC, network policies, policy enforcement)
+- **secure-cicd-aks** *(in progress)* — Scanned, signed images deployed to AKS from GitHub Actions
+- **cloud-security-detections** *(in progress)* — KQL detections for Entra ID and AKS, with tuning notes
+
+## Background
+
+- **Microsoft** — Cloud Security Engineer, Advanced Cloud and AI / Azure Government Cloud (2022–2025)
+- **Shepherd Technologies** — Cybersecurity Consultant (2025–present)
+- **Cubic Corporation** — Cybersecurity Engineer (2022)
+- **Hello Web, Inc.** — Security DevOps Engineer and Engineering Manager (2017–2021)
+- **Purdue University Global** — B.S. in Cybersecurity and Cloud Computing (2021)
+
+**Technical skills:** Python, Kubernetes, SQL, software development, network engineering, cloud infrastructure, systems engineering
+
+**Languages:** English, Spanish, Portuguese
