@@ -1,8 +1,8 @@
 # Hi, I'm Gil Silva
 
-**Cloud Security Engineer | Cybersecurity Consultant | Author**
+**Cloud Security Engineer | Cybersecurity Consultant**
 
-Cloud Security Engineer, Cybersecurity Consultant and Author.
+Cloud Security Engineer, Cybersecurity Consultant.
 
 ## What I work on
 
