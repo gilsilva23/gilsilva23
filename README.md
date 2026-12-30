@@ -19,6 +19,7 @@ Cloud Security Engineer, Cybersecurity Consultant and Author.
 - **[cloud-security-detections](https://github.com/gilsilva23/cloud-security-detections)** — Microsoft Sentinel/Defender KQL detections for Entra ID, AKS, Key Vault, and Azure activity, mapped to MITRE ATT&CK with sample data and response playbooks
 - **[azure-identity-guardrails](https://github.com/gilsilva23/azure-identity-guardrails)** — Microsoft Entra ID security as code: Conditional Access policy set (report-only by default), PIM design, access reviews, workload identity federation, and break-glass procedures
 - **[azure-policy-guardrails](https://github.com/gilsilva23/azure-policy-guardrails)** — Azure governance as code: custom Azure Policy definitions and initiative (deny public IPs, private endpoints, TLS 1.2+, allowed regions, Defender plans) mapped to NIST 800-53/FedRAMP, with compliance queries and safe audit-to-deny rollout guidance
+- **[azure-secure-network-lab](https://github.com/gilsilva23/azure-secure-network-lab)** — Azure hub-and-spoke secure network in Terraform: segmentation with NSGs/ASGs, Azure Firewall forced-tunneling egress, private endpoints/DNS, Bastion-only admin, hybrid VPN/BGP design, and a network troubleshooting runbook
 
 ## Background
 
