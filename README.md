@@ -16,6 +16,7 @@ Former Microsoft Cloud Security Engineer (Azure Government Cloud) and Cybersecur
 - **[aks-secure-baseline](https://github.com/gilsilva23/aks-secure-baseline)** — A secure-by-default AKS reference implementation (private cluster, Entra Workload ID, Azure Policy, Defender for Containers)
 - **[kubernetes-security-lab](https://github.com/gilsilva23/kubernetes-security-lab)** — Hands-on Kubernetes hardening lab (RBAC, network policies, policy enforcement)
 - **[cloud-security-detections](https://github.com/gilsilva23/cloud-security-detections)** — Microsoft Sentinel/Defender KQL detections for Entra ID, AKS, Key Vault, and Azure activity, mapped to MITRE ATT&CK with sample data and response playbooks
+- **[azure-identity-guardrails](https://github.com/gilsilva23/azure-identity-guardrails)** — Microsoft Entra ID security as code: Conditional Access policy set (report-only by default), PIM design, access reviews, workload identity federation, and break-glass procedures
 
 ## Background
 
