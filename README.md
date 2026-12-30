@@ -2,7 +2,7 @@
 
 **Cloud Security Engineer | Cybersecurity Consultant | Author**
 
-Cloud Security Engineer, Cybersecurity Consultant and Author — currently writing my first book, on Python programming for beginners. I help organizations assess risk, strengthen cloud defenses, and meet compliance requirements — identity first, least privilege by default, and controls you can actually operate.
+Cloud Security Engineer, Cybersecurity Consultant and Author — former Microsoft Azure Engineer. I help organizations assess risk, strengthen cloud defenses, and meet compliance requirements — identity first, least privilege by default, and controls you can actually operate.
 
 ## What I work on
 
