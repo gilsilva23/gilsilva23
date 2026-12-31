@@ -21,6 +21,7 @@ Cloud Security Engineer, Cybersecurity Consultant.
 - **[azure-policy-guardrails](https://github.com/gilsilva23/azure-policy-guardrails)** — Azure governance as code: custom Azure Policy definitions and initiative (deny public IPs, private endpoints, TLS 1.2+, allowed regions, Defender plans) mapped to NIST 800-53/FedRAMP, with compliance queries and safe audit-to-deny rollout guidance
 - **[network-flow-dashboard](https://github.com/gilsilva23/network-flow-dashboard)** — Lightweight Prometheus/Grafana stack visualizing allowed vs. dropped network flows: Python flow exporter (demo mode, sentinel-net-blocker events, nftables counters), provisioned dashboards, recording rules, and alerts
 - **[azure-secure-network-lab](https://github.com/gilsilva23/azure-secure-network-lab)** — Azure hub-and-spoke secure network in Terraform: segmentation with NSGs/ASGs, Azure Firewall forced-tunneling egress, private endpoints/DNS, Bastion-only admin, hybrid VPN/BGP design, and a network troubleshooting runbook
+- **[multi-agent-workflow](https://github.com/gilsilva23/multi-agent-workflow)** — Provider-agnostic multi-agent workflow (Claude primary; OpenAI, Azure OpenAI, local, or mock): planner/researcher/writer/reviewer agents with allow-listed tool calling, tracing, and cost logs — demo mode runs with no API key
 
 ## Background
 
