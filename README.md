@@ -13,6 +13,7 @@ Cloud Security Engineer, Cybersecurity Consultant.
 
 ## Featured projects
 
+- **[incident-response-automation](https://github.com/gilsilva23/incident-response-automation)** — SOAR-style incident response in Python: YAML playbooks (compromised account, malware host, brute force) with dry-run by default, human approval gates on destructive actions, evidence hashing, and a hash-chained audit log
 - **[continuous-compliance-audit-engine](https://github.com/gilsilva23/continuous-compliance-audit-engine)** — Continuous compliance automation: evidence collection, control testing, and NIST / ISO 27001 / PCI DSS / SOX crosswalk with hash-verified evidence and auditor-ready reports
 - **[aks-secure-baseline](https://github.com/gilsilva23/aks-secure-baseline)** — A secure-by-default AKS reference implementation (private cluster, Entra Workload ID, Azure Policy, Defender for Containers)
 - **[kubernetes-security-lab](https://github.com/gilsilva23/kubernetes-security-lab)** — Hands-on Kubernetes hardening lab (RBAC, network policies, policy enforcement)
